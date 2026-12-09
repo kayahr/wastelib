@@ -42,7 +42,7 @@ const ALL_FILES: WastelandFilename[] = [
 /**
  * Checks wether the given filename is a wasteland filename.
  *
- * @param filename  The filename to check.
+ * @param filename - The filename to check.
  * @returns True if filename is a wasteland filename, false if not.
  */
 function isWastelandFilename(filename: string): filename is WastelandFilename {
@@ -82,8 +82,8 @@ function openDB(): Promise<IDBDatabase> {
 /**
  * Returns a Wasteland file from the database.
  *
- * @param db    The database.
- * @param name  The name of the file to return.
+ * @param db   - The database.
+ * @param name - The name of the file to return.
  * @returns The file read from the database. If file is not found then undefined is returned.
  */
 function getFile(db: IDBDatabase, name: WastelandFilename): Promise<File | undefined> {
@@ -108,8 +108,8 @@ function getFile(db: IDBDatabase, name: WastelandFilename): Promise<File | undef
 /**
  * Stores a file in the database. None-Wasteland files are ignored.
  *
- * @param db    The database.
- * @param file  The file to store.
+ * @param db   - The database.
+ * @param file - The file to store.
  */
 function putFile(db: IDBDatabase, file: File): Promise<void> {
     const fileName = file.name.toUpperCase();
@@ -136,8 +136,8 @@ function putFile(db: IDBDatabase, file: File): Promise<void> {
 /**
  * Stores multiple files in the database. None-Wasteland files are ignored.
  *
- * @param db     The database.
- * @param files  The files to store.
+ * @param db    - The database.
+ * @param files - The files to store.
  */
 async function putFiles(db: IDBDatabase, files: File[]): Promise<void> {
     for (const file of files) {
@@ -153,8 +153,8 @@ async function putFiles(db: IDBDatabase, files: File[]): Promise<void> {
  *
  * This function calls itself recursively until all files are present in the database.
  *
- * @param db            The database.
- * @param installFiles  The installation callback to call if not all Wasteland files were found in the database.
+ * @param db           - The database.
+ * @param installFiles - The installation callback to call if not all Wasteland files were found in the database.
  * @returns Array with all Wasteland files.
  */
 async function getFiles(db: IDBDatabase,
@@ -191,7 +191,7 @@ export class WebAssets {
     /**
      * Creates the web assets factory with the given file map.
      *
-     * @param files  The file map mapping filenames to Wasteland files installed in the browser.
+     * @param files - The file map mapping filenames to Wasteland files installed in the browser.
      */
     private constructor(files: Record<string, File>) {
         this.files = files;
@@ -200,13 +200,13 @@ export class WebAssets {
     /**
      * Creates the web assets factory.
      *
-     * @param installFiles  Callback called when not all files are found in the browser. The callback must do some UI
-     *                      work to let the user select the missing files (filenames of the missing files and the
-     *                      present files are passed to the callback) and then the list of selected files must be
-     *                      returned asynchronously. None-Wasteland files in the returned list are ignored. The
-     *                      callback is called again if files are still missing.
-     * @param filenames     Optional list of filenames to install. If not specified then all supported Wasteland
-     *                      files are installed.
+     * @param installFiles - Callback called when not all files are found in the browser. The callback must do some UI
+     *                       work to let the user select the missing files (filenames of the missing files and the
+     *                       present files are passed to the callback) and then the list of selected files must be
+     *                       returned asynchronously. None-Wasteland files in the returned list are ignored. The
+     *                       callback is called again if files are still missing.
+     * @param filenames    - Optional list of filenames to install. If not specified then all supported Wasteland
+     *                       files are installed.
      * @returns The created web assets factory.
      */
     public static async create(
@@ -220,7 +220,7 @@ export class WebAssets {
     /**
      * Returns the wasteland file with the given filename.
      *
-     * @param filename  The name of the file to return.
+     * @param filename - The name of the file to return.
      * @returns The file.
      */
     private getFile(filename: WastelandFilename): File {

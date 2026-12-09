@@ -33,7 +33,7 @@ export class PortraitUpdate implements Iterable<PortraitPatch> {
      * Reads an animation update from the given reader. If the end of the animation has been reached then `null` is
      * returned.
      *
-     * @param reader  The reader to read the animation update from.
+     * @param reader - The reader to read the animation update from.
      * @returns The read animation update or null if end of animation has been reached.
      * @internal
      */

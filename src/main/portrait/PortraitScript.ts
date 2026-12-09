@@ -46,7 +46,7 @@ export class PortraitScript {
     /**
      * Reads a portrait animation script.
      *
-     * @param reader  The reader to read the script from.
+     * @param reader - The reader to read the script from.
      * @returns The read portrait animation script.
      * @internal
      */

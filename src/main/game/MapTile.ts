@@ -16,9 +16,9 @@ export class MapTile {
     /**
      * Creates a new map tile.
      *
-     * @param actionClass  The action class of this tile.
-     * @param action       The action to execute when player enters the tile.
-     * @param image        The index of the image of the active tileset to display.
+     * @param actionClass - The action class of this tile.
+     * @param action      - The action to execute when player enters the tile.
+     * @param image       - The index of the image of the active tileset to display.
      */
     public constructor(actionClass: ActionClass, action: number, image: number) {
         this.actionClass = actionClass;

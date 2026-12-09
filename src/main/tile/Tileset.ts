@@ -20,8 +20,8 @@ export class Tileset implements Iterable<Tile> {
     /**
      * Creates a new tileset with the given tiles.
      *
-     * @param tiles  The tiles in this set.
-     * @param disk   The disk number.
+     * @param tiles - The tiles in this set.
+     * @param disk  - The disk number.
      */
     public constructor(tiles: Tile[], disk: number) {
         this.#tiles = tiles;

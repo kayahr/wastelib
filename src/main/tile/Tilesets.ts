@@ -16,7 +16,7 @@ export class Tilesets implements Iterable<Tileset> {
     /**
      * Creates a new tilesets container with the given tilesets.
      *
-     * @param chars  The tilesets.
+     * @param chars - The tilesets.
      */
     private constructor(...tilesets: Tileset[]) {
         this.#tilesets = tilesets;

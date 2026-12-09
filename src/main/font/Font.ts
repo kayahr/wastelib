@@ -15,7 +15,7 @@ export class Font implements Iterable<FontChar> {
     /**
      * Creates a new font container with the given font characters.
      *
-     * @param chars  The font character images.
+     * @param chars - The font character images.
      */
     private constructor(chars: FontChar[]) {
         this.#chars = chars;

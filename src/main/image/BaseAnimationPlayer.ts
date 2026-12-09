@@ -127,7 +127,7 @@ export abstract class BaseAnimationPlayer<A extends BaseImage, T extends BaseIma
     /**
      * Sets the animation speed in milliseconds per time unit. Default is 50.
      *
-     * @param speed  The animation speed to set.
+     * @param speed - The animation speed to set.
      */
     public setSpeed(speed: number): void {
         this.#speed = speed;
